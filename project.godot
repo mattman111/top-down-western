@@ -23,6 +23,12 @@ window/stretch/aspect="expand"
 
 project/assembly_name="TopDownWestern"
 
+[file_customization]
+
+folder_colors={
+"res://Blend Files/": "red"
+}
+
 [gui]
 
 common/auto_focus_strategy=1
