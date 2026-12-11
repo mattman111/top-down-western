@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://c4vgjj3crorpn"]
 
 [ext_resource type="Script" uid="uid://cip4f3kalsfo7" path="res://Scenes/Player/Player.cs" id="1_s0eop"]
+[ext_resource type="PackedScene" uid="uid://d2bo8cv5lcf5m" path="res://Blend Files/test.blend" id="2_ft8w5"]
 
 [node name="Player" type="Node3D" unique_id=345337550]
 script = ExtResource("1_s0eop")
+
+[node name="test" parent="." unique_id=1221245659 instance=ExtResource("2_ft8w5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9994264, 0, -0.31131506)
