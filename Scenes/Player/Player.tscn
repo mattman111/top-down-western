@@ -1,11 +1,10 @@
 [gd_scene format=3 uid="uid://c4vgjj3crorpn"]
 
 [ext_resource type="Script" uid="uid://cip4f3kalsfo7" path="res://Scenes/Player/Player.cs" id="1_s0eop"]
-[ext_resource type="PackedScene" uid="uid://d2bo8cv5lcf5m" path="res://Blend Files/test.blend" id="2_ft8w5"]
+[ext_resource type="PackedScene" uid="uid://ulsnvh40yiqy" path="res://Blend Files/cowboy.blend" id="2_ft8w5"]
 
-[node name="Player" type="Node3D" unique_id=345337550]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.66035366, 0, 0)
+[node name="Player" type="CharacterBody3D" unique_id=314881031]
 script = ExtResource("1_s0eop")
 
-[node name="test" parent="." unique_id=1221245659 instance=ExtResource("2_ft8w5")]
-transform = Transform3D(1.0618602, 0, 0, 0, 1.0618602, 0, 0, 0, 1.0618602, -3.5069077, 0, -0.31131506)
+[node name="cowboy" parent="." unique_id=1645659252 instance=ExtResource("2_ft8w5")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 0, 0, 0)

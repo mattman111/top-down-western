@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://3kvb3j0qv8gh"]
+
+[ext_resource type="PackedScene" uid="uid://c4vgjj3crorpn" path="res://Scenes/Player/Player.tscn" id="1_fic35"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_fic35"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_ttfpk"]
+sky_material = SubResource("ProceduralSkyMaterial_fic35")
+
+[sub_resource type="Environment" id="Environment_sl8l7"]
+background_mode = 2
+sky = SubResource("Sky_ttfpk")
+
+[sub_resource type="BoxMesh" id="BoxMesh_4n1qp"]
+
+[node name="MovementTest" type="Node3D" unique_id=1951557217]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=587470934]
+environment = SubResource("Environment_sl8l7")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=189007126]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=206472062]
+transform = Transform3D(1, 0, 0, 0, 0.64278764, 0.76604444, 0, -0.76604444, 0.64278764, 0.20527601, 3.5, 3.8083062)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=1855031444]
+transform = Transform3D(7.3365097, 0, 0, 0, 0.1189069, 0, 0, 0, -6.670223, 0, -0.06611252, 0)
+mesh = SubResource("BoxMesh_4n1qp")
+
+[node name="Player" parent="." unique_id=345337550 instance=ExtResource("1_fic35")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
+_speed = 10.0
+_acceleration = 10.0
+_friction = 10.0
