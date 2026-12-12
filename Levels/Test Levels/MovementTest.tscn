@@ -34,5 +34,6 @@ mesh = SubResource("BoxMesh_4n1qp")
 [node name="Player" parent="." unique_id=345337550 instance=ExtResource("1_fic35")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
 _speed = 10.0
-_acceleration = 10.0
-_friction = 10.0
+_acceleration = 20.0
+_friction = 20.0
+_debug = true
