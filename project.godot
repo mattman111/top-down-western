@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="TopDownWestern"
+run/main_scene="uid://c4vgjj3crorpn"
 config/features=PackedStringArray("4.8", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
 

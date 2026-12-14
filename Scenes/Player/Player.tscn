@@ -2,9 +2,21 @@
 
 [ext_resource type="Script" uid="uid://cip4f3kalsfo7" path="res://Scenes/Player/Player.cs" id="1_s0eop"]
 [ext_resource type="PackedScene" uid="uid://ulsnvh40yiqy" path="res://Blend Files/cowboy.blend" id="2_ft8w5"]
+[ext_resource type="PackedScene" uid="uid://vnfdktivnc10" path="res://Blend Files/shovel.glb" id="3_jmcll"]
+[ext_resource type="PackedScene" uid="uid://bne8lldl6jstk" path="res://Blend Files/pickaxe.glb" id="4_4wape"]
+[ext_resource type="PackedScene" uid="uid://bswxk85tm8yk" path="res://Blend Files/Create_F.glb" id="5_t26db"]
 
 [node name="Player" type="CharacterBody3D" unique_id=314881031]
 script = ExtResource("1_s0eop")
 
 [node name="cowboy" parent="." unique_id=1645659252 instance=ExtResource("2_ft8w5")]
 transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 0, 0, 0)
+
+[node name="shovel" parent="." unique_id=808495075 instance=ExtResource("3_jmcll")]
+transform = Transform3D(-0.22303943, -1.9498728e-08, 4.1328035e-16, 6.3567374e-09, -0.07271261, -0.21085416, 1.8433454e-08, -0.21085414, 0.07271261, -4.5286493, 1.657154, 2.056153)
+
+[node name="pickaxe" parent="." unique_id=291388450 instance=ExtResource("4_4wape")]
+transform = Transform3D(-0.2478757, 0.38494325, 0, -0.38494325, -0.2478757, 0, 0, 0, 0.45784676, -5.685284, 2.1839652, 0.5384946)
+
+[node name="Create_F" parent="." unique_id=740302881 instance=ExtResource("5_t26db")]
+transform = Transform3D(1.0603652, 0, 0, 0, 1.0603652, 0, 0, 0, 1.0603652, -4.5535355, 0, 0.63267565)
